@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36127.28
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaskPlanner", "WinFormsApp5\TaskPlanner.csproj", "{661D0C13-FF18-461B-99F2-FD3D08B38721}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{661D0C13-FF18-461B-99F2-FD3D08B38721}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{661D0C13-FF18-461B-99F2-FD3D08B38721}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{661D0C13-FF18-461B-99F2-FD3D08B38721}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{661D0C13-FF18-461B-99F2-FD3D08B38721}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8EE33C07-3648-4ADC-A3F7-94EB7BEDF0D2}
+	EndGlobalSection
+EndGlobal
